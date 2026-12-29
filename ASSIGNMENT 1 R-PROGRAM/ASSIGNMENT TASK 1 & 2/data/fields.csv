@@ -1,0 +1,7 @@
+"field_id","farm_id","area_ha","soil_type","irrigation","crop","stage","sowing_date","soil_ph"
+"FD01","FM01",2.5,"Alluvial","Canal","Rice","Vegetative",2026-10-05,6.4
+"FD02","FM01",3,"Alluvial","Canal","Rice","Flowering",2026-09-10,6.8
+"FD03","FM02",2,"Red","Drip","Sugarcane","Vegetative",2026-08-20,7.1
+"FD04","FM02",3.2,"Black","Drip","Cotton","Flowering",2026-09-01,7.8
+"FD05","FM03",1.8,"Red","Sprinkler","Groundnut","Sowing",2026-12-10,6.2
+"FD06","FM03",2,"Laterite","Rainfed","Groundnut","Maturity",2026-09-15,5.6
