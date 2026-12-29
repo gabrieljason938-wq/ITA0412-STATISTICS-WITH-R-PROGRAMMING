@@ -1,7 +1,0 @@
-"field_id","farm_name","district","crop","stage","area_ha","latest_moisture","min_moisture","needs_water","soil_ph","ph_ok"
-"FD01","Green Valley","Thanjavur","Rice","Vegetative",2.5,36,35,FALSE,6.4,TRUE
-"FD02","Green Valley","Thanjavur","Rice","Flowering",3,32,35,TRUE,6.8,TRUE
-"FD03","River Bend","Erode","Sugarcane","Vegetative",2,31,30,FALSE,7.1,TRUE
-"FD04","River Bend","Erode","Cotton","Flowering",3.2,21,22,TRUE,7.8,TRUE
-"FD05","Sunrise Acres","Salem","Groundnut","Sowing",1.8,20,18,FALSE,6.2,TRUE
-"FD06","Sunrise Acres","Salem","Groundnut","Maturity",2,15,18,TRUE,5.6,FALSE
